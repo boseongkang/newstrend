@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T16:27:00+00:00",
+  "generated_at": "2026-11-29T19:30:29+00:00",
   "source": {
-    "signal_corr_updated": "2026-11-29T16:25:52Z",
+    "signal_corr_updated": "2026-11-29T19:29:32Z",
     "n_pairs_total": 2706,
     "n_dates": 180,
     "prices_tickers": 91,
@@ -20,8 +20,68 @@
     },
     "active_z_threshold": 1.5
   },
-  "active_terms": {},
+  "active_terms": {
+    "prime": 1.619,
+    "sunday": 2.067,
+    "generation": 1.633,
+    "gaming": 5.935,
+    "spain": 3.645,
+    "study": 2.411
+  },
   "stock_chains": [
+    {
+      "term": "prime",
+      "is_active_today": true,
+      "today_z": 1.619,
+      "hop1": {
+        "ticker": "BLK",
+        "sector": "02 Finance",
+        "entity": "BlackRock, Inc.",
+        "corr": -0.3119,
+        "lag": -1,
+        "hit_rate": 0.5,
+        "direction": "bear",
+        "avg_ret_1d": -1.222,
+        "confidence": 0.331
+      },
+      "hop2": [
+        {
+          "ticker": "DIA",
+          "ticker_corr": 0.625,
+          "implied_dir": "bear",
+          "sector": null,
+          "entity": null
+        },
+        {
+          "ticker": "MS",
+          "ticker_corr": 0.586,
+          "implied_dir": "bear",
+          "sector": "02 Finance",
+          "entity": "MORGAN STANLEY"
+        },
+        {
+          "ticker": "IWM",
+          "ticker_corr": 0.578,
+          "implied_dir": "bear",
+          "sector": null,
+          "entity": null
+        },
+        {
+          "ticker": "GS",
+          "ticker_corr": 0.573,
+          "implied_dir": "bear",
+          "sector": "02 Finance",
+          "entity": "GOLDMAN SACHS GROUP INC"
+        },
+        {
+          "ticker": "SPY",
+          "ticker_corr": 0.57,
+          "implied_dir": "bear",
+          "sector": null,
+          "entity": null
+        }
+      ]
+    },
     {
       "term": "project",
       "is_active_today": false,
@@ -2967,59 +3027,6 @@
       ]
     },
     {
-      "term": "prime",
-      "is_active_today": false,
-      "today_z": null,
-      "hop1": {
-        "ticker": "BLK",
-        "sector": "02 Finance",
-        "entity": "BlackRock, Inc.",
-        "corr": -0.3119,
-        "lag": -1,
-        "hit_rate": 0.5,
-        "direction": "bear",
-        "avg_ret_1d": -1.222,
-        "confidence": 0.331
-      },
-      "hop2": [
-        {
-          "ticker": "DIA",
-          "ticker_corr": 0.625,
-          "implied_dir": "bear",
-          "sector": null,
-          "entity": null
-        },
-        {
-          "ticker": "MS",
-          "ticker_corr": 0.586,
-          "implied_dir": "bear",
-          "sector": "02 Finance",
-          "entity": "MORGAN STANLEY"
-        },
-        {
-          "ticker": "IWM",
-          "ticker_corr": 0.578,
-          "implied_dir": "bear",
-          "sector": null,
-          "entity": null
-        },
-        {
-          "ticker": "GS",
-          "ticker_corr": 0.573,
-          "implied_dir": "bear",
-          "sector": "02 Finance",
-          "entity": "GOLDMAN SACHS GROUP INC"
-        },
-        {
-          "ticker": "SPY",
-          "ticker_corr": 0.57,
-          "implied_dir": "bear",
-          "sector": null,
-          "entity": null
-        }
-      ]
-    },
-    {
       "term": "comes",
       "is_active_today": false,
       "today_z": null,
@@ -3354,7 +3361,97 @@
       "is_active_today": false
     }
   ],
-  "ticker_pressure": [],
+  "ticker_pressure": [
+    {
+      "ticker": "BLK",
+      "sector": "02 Finance",
+      "entity": "BlackRock, Inc.",
+      "fund_score": 0.591,
+      "inbound": [
+        {
+          "term": "prime",
+          "direction": "bear",
+          "today_z": 1.619,
+          "hit_rate": 0.5
+        }
+      ]
+    },
+    {
+      "ticker": "DIA",
+      "sector": null,
+      "entity": null,
+      "fund_score": null,
+      "inbound": [
+        {
+          "term": "prime",
+          "via": "BLK",
+          "direction": "bear",
+          "today_z": 1.619,
+          "indirect": true
+        }
+      ]
+    },
+    {
+      "ticker": "MS",
+      "sector": "02 Finance",
+      "entity": "MORGAN STANLEY",
+      "fund_score": 0.422,
+      "inbound": [
+        {
+          "term": "prime",
+          "via": "BLK",
+          "direction": "bear",
+          "today_z": 1.619,
+          "indirect": true
+        }
+      ]
+    },
+    {
+      "ticker": "IWM",
+      "sector": null,
+      "entity": null,
+      "fund_score": null,
+      "inbound": [
+        {
+          "term": "prime",
+          "via": "BLK",
+          "direction": "bear",
+          "today_z": 1.619,
+          "indirect": true
+        }
+      ]
+    },
+    {
+      "ticker": "GS",
+      "sector": "02 Finance",
+      "entity": "GOLDMAN SACHS GROUP INC",
+      "fund_score": 0.437,
+      "inbound": [
+        {
+          "term": "prime",
+          "via": "BLK",
+          "direction": "bear",
+          "today_z": 1.619,
+          "indirect": true
+        }
+      ]
+    },
+    {
+      "ticker": "SPY",
+      "sector": null,
+      "entity": null,
+      "fund_score": null,
+      "inbound": [
+        {
+          "term": "prime",
+          "via": "BLK",
+          "direction": "bear",
+          "today_z": 1.619,
+          "indirect": true
+        }
+      ]
+    }
+  ],
   "quality": {
     "data_window_days": 180,
     "stock_signals": 116,
