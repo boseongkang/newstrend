@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:58:58Z",
+  "updated": "2026-11-30T20:26:38Z",
   "mode": "active",
   "config": {
     "min_data": 100,
@@ -7,16 +7,16 @@
     "target": "fwd_5d_return"
   },
   "data_summary": {
-    "n_total_with_target": 13326,
-    "n_train": 9328,
-    "n_test": 3998,
+    "n_total_with_target": 13593,
+    "n_train": 9515,
+    "n_test": 4078,
     "train_date_range": [
       "2026-04-17",
-      "2026-08-17"
+      "2026-08-19"
     ],
     "test_date_range": [
-      "2026-08-17",
-      "2026-11-19"
+      "2026-08-19",
+      "2026-11-22"
     ],
     "n_features_categorical": 8,
     "n_features_numeric": 18
@@ -24,83 +24,83 @@
   "models": {
     "LinearRegression": {
       "train": {
-        "mae_pct": 5.2843,
-        "rmse_pct": 8.5585,
-        "r2": 0.0302,
-        "directional_accuracy": 0.5766
+        "mae_pct": 5.2997,
+        "rmse_pct": 8.707,
+        "r2": 0.0304,
+        "directional_accuracy": 0.5787
       },
       "test": {
-        "mae_pct": 167918515698.6852,
-        "rmse_pct": 459461740112.8326,
-        "r2": -3.394617594056209e+21,
-        "directional_accuracy": 0.4665
+        "mae_pct": 5.7463,
+        "rmse_pct": 7.9613,
+        "r2": -0.1408,
+        "directional_accuracy": 0.487
       }
     },
     "Ridge": {
       "train": {
-        "mae_pct": 5.2841,
-        "rmse_pct": 8.5593,
-        "r2": 0.03,
-        "directional_accuracy": 0.5737
+        "mae_pct": 5.2992,
+        "rmse_pct": 8.7078,
+        "r2": 0.0302,
+        "directional_accuracy": 0.5764
       },
       "test": {
-        "mae_pct": 5.8603,
-        "rmse_pct": 8.4784,
-        "r2": -0.1559,
-        "directional_accuracy": 0.465
+        "mae_pct": 5.7429,
+        "rmse_pct": 7.9551,
+        "r2": -0.139,
+        "directional_accuracy": 0.4899
       }
     },
     "RandomForest": {
       "train": {
-        "mae_pct": 1.5988,
-        "rmse_pct": 2.9776,
-        "r2": 0.8826,
-        "directional_accuracy": 0.9313
+        "mae_pct": 1.5899,
+        "rmse_pct": 2.9361,
+        "r2": 0.8897,
+        "directional_accuracy": 0.9293
       },
       "test": {
-        "mae_pct": 6.2006,
-        "rmse_pct": 8.638,
-        "r2": -0.1998,
-        "directional_accuracy": 0.4535
+        "mae_pct": 6.2211,
+        "rmse_pct": 8.6854,
+        "r2": -0.3577,
+        "directional_accuracy": 0.476
       },
       "top_feature_importance": {
-        "ta_atr14": 0.201,
-        "ta_hv20": 0.1819,
-        "ta_rsi14": 0.1053,
-        "confidence": 0.1004,
-        "fund_score": 0.0597,
-        "news_best_conf": 0.059,
-        "fund_health": 0.0453,
-        "news_z": 0.0395,
-        "fund_quality": 0.0288,
-        "fund_growth": 0.0275,
-        "ta_trend_bull": 0.0177,
-        "ta_trend_strong_bear": 0.0158,
-        "action_WATCH": 0.0084,
-        "action_HOLD": 0.0081,
-        "action_REDUCE": 0.0072
+        "ta_atr14": 0.2356,
+        "ta_hv20": 0.1788,
+        "ta_rsi14": 0.1037,
+        "confidence": 0.0845,
+        "fund_score": 0.0601,
+        "news_best_conf": 0.0539,
+        "fund_health": 0.0448,
+        "news_z": 0.035,
+        "fund_quality": 0.0275,
+        "fund_growth": 0.0242,
+        "ta_trend_strong_bear": 0.0197,
+        "ta_trend_bull": 0.0145,
+        "action_WATCH": 0.0087,
+        "action_HOLD": 0.0072,
+        "ins_score": 0.0069
       }
     },
     "GradientBoosting": {
       "train": {
-        "mae_pct": 4.7165,
-        "rmse_pct": 7.0904,
-        "r2": 0.3344,
-        "directional_accuracy": 0.6446
+        "mae_pct": 4.7042,
+        "rmse_pct": 6.9705,
+        "r2": 0.3786,
+        "directional_accuracy": 0.6512
       },
       "test": {
-        "mae_pct": 6.0913,
-        "rmse_pct": 8.5916,
-        "r2": -0.187,
-        "directional_accuracy": 0.4492
+        "mae_pct": 5.9865,
+        "rmse_pct": 8.3293,
+        "r2": -0.2487,
+        "directional_accuracy": 0.4738
       }
     }
   },
   "winner": {
-    "model": "LinearRegression",
-    "mae_pct": 167918515698.6852,
-    "rmse_pct": 459461740112.8326,
-    "r2": -3.394617594056209e+21,
-    "directional_accuracy": 0.4665
+    "model": "Ridge",
+    "mae_pct": 5.7429,
+    "rmse_pct": 7.9551,
+    "r2": -0.139,
+    "directional_accuracy": 0.4899
   }
 }
