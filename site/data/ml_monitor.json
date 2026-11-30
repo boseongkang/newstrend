@@ -26239,10 +26239,30 @@
       "hash_ok": true,
       "ood": true,
       "unfreeze_ready": false
+    },
+    {
+      "updated": "2026-11-30T02:07:20Z",
+      "n_pred_total": 23400,
+      "n_evaluated": 21386,
+      "models": {
+        "RandomForest": {
+          "alpha": -0.446,
+          "p": 0.0014,
+          "n": 7547
+        },
+        "GradientBoosting": {
+          "alpha": -0.505,
+          "p": 0.001,
+          "n": 7547
+        }
+      },
+      "hash_ok": true,
+      "ood": true,
+      "unfreeze_ready": false
     }
   ],
   "latest": {
-    "updated": "2026-11-29T19:31:31Z",
+    "updated": "2026-11-30T02:07:20Z",
     "baseline_date": "2026-05-25",
     "model_hashes": {
       "RandomForest": "a2947618dfbb05bd",
@@ -26254,10 +26274,10 @@
       "n_dates": 25
     },
     "prediction_log": {
-      "total": 23220,
+      "total": 23400,
       "evaluated": 21386,
-      "pending": 1834,
-      "new_today": 0,
+      "pending": 2014,
+      "new_today": 180,
       "newly_evaluated": 0
     },
     "forward": {
@@ -26359,12 +26379,12 @@
       "confidence_note": "UNTESTED REGIME: NEUTRAL was 0.0% of training data. Predictions unreliable."
     },
     "bias_monitor": {
-      "n_total_predictions": 23220,
+      "n_total_predictions": 23400,
       "n_evaluated": 21386,
-      "long_ratio": 0.854,
+      "long_ratio": 0.855,
       "long_bias_warning": true,
       "top_sector": "Technology",
-      "top_sector_pct": 42.0,
+      "top_sector_pct": 42.1,
       "sector_concentration_warning": false,
       "calibration": {
         "accuracy": 0.475,
@@ -26376,7 +26396,7 @@
     "alerts": [
       "REGIME CHANGE: non-RISK-ON data detected in forward predictions",
       "OOD: UNTESTED REGIME: NEUTRAL was 0.0% of training data. Predictions unreliable.",
-      "BIAS: long_ratio=85.4% \u2014 model may be systematically long"
+      "BIAS: long_ratio=85.5% \u2014 model may be systematically long"
     ],
     "unfreeze_check": {
       "forward_alpha_significant": false,
@@ -26385,5 +26405,5 @@
     },
     "label": "ADVISORY ONLY \u00b7 paper trading \u00b7 unverified \u00b7 single-regime baseline"
   },
-  "updated": "2026-11-29T19:31:31Z"
+  "updated": "2026-11-30T02:07:20Z"
 }
