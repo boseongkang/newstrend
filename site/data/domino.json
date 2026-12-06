@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T16:31:24+00:00",
+  "generated_at": "2026-12-06T19:28:19+00:00",
   "source": {
-    "signal_corr_updated": "2026-12-06T16:30:33Z",
+    "signal_corr_updated": "2026-12-06T19:27:29Z",
     "n_pairs_total": 2582,
     "n_dates": 180,
     "prices_tickers": 91,
@@ -21,9 +21,95 @@
     "active_z_threshold": 1.5
   },
   "active_terms": {
-    "music": 2.389
+    "series": 1.69,
+    "times": 1.748,
+    "sunday": 1.636,
+    "event": 1.937,
+    "significant": 1.647,
+    "things": 2.444,
+    "moving": 1.636,
+    "university": 2.544,
+    "finally": 1.664
   },
   "stock_chains": [
+    {
+      "term": "series",
+      "is_active_today": true,
+      "today_z": 1.69,
+      "hop1": {
+        "ticker": "BKNG",
+        "sector": "01 Energy & Transportation",
+        "entity": "Booking Holdings Inc.",
+        "corr": 0.3022,
+        "lag": -2,
+        "hit_rate": 0.545,
+        "direction": "bull",
+        "avg_ret_1d": -0.071,
+        "confidence": 0.372
+      },
+      "hop2": [
+        {
+          "ticker": "ABNB",
+          "ticker_corr": 0.557,
+          "implied_dir": "bull",
+          "sector": "07 Trade & Services",
+          "entity": "Airbnb, Inc."
+        }
+      ]
+    },
+    {
+      "term": "times",
+      "is_active_today": true,
+      "today_z": 1.748,
+      "hop1": {
+        "ticker": "BLK",
+        "sector": "02 Finance",
+        "entity": "BlackRock, Inc.",
+        "corr": 0.3061,
+        "lag": -4,
+        "hit_rate": 0.5,
+        "direction": "bull",
+        "avg_ret_1d": 0.603,
+        "confidence": 0.313
+      },
+      "hop2": [
+        {
+          "ticker": "DIA",
+          "ticker_corr": 0.625,
+          "implied_dir": "bull",
+          "sector": null,
+          "entity": null
+        },
+        {
+          "ticker": "MS",
+          "ticker_corr": 0.584,
+          "implied_dir": "bull",
+          "sector": "02 Finance",
+          "entity": "MORGAN STANLEY"
+        },
+        {
+          "ticker": "IWM",
+          "ticker_corr": 0.578,
+          "implied_dir": "bull",
+          "sector": null,
+          "entity": null
+        },
+        {
+          "ticker": "GS",
+          "ticker_corr": 0.568,
+          "implied_dir": "bull",
+          "sector": "02 Finance",
+          "entity": "GOLDMAN SACHS GROUP INC"
+        },
+        {
+          "ticker": "SPY",
+          "ticker_corr": 0.566,
+          "implied_dir": "bull",
+          "sector": null,
+          "entity": null
+        }
+      ]
+    },
     {
       "term": "attack",
       "is_active_today": false,
@@ -3554,31 +3640,6 @@
       "hop2": []
     },
     {
-      "term": "series",
-      "is_active_today": false,
-      "today_z": null,
-      "hop1": {
-        "ticker": "BKNG",
-        "sector": "01 Energy & Transportation",
-        "entity": "Booking Holdings Inc.",
-        "corr": 0.3022,
-        "lag": -2,
-        "hit_rate": 0.545,
-        "direction": "bull",
-        "avg_ret_1d": -0.071,
-        "confidence": 0.372
-      },
-      "hop2": [
-        {
-          "ticker": "ABNB",
-          "ticker_corr": 0.557,
-          "implied_dir": "bull",
-          "sector": "07 Trade & Services",
-          "entity": "Airbnb, Inc."
-        }
-      ]
-    },
-    {
       "term": "full",
       "is_active_today": false,
       "today_z": null,
@@ -4871,59 +4932,6 @@
       "hop2": []
     },
     {
-      "term": "times",
-      "is_active_today": false,
-      "today_z": null,
-      "hop1": {
-        "ticker": "BLK",
-        "sector": "02 Finance",
-        "entity": "BlackRock, Inc.",
-        "corr": 0.3061,
-        "lag": -4,
-        "hit_rate": 0.5,
-        "direction": "bull",
-        "avg_ret_1d": 0.603,
-        "confidence": 0.313
-      },
-      "hop2": [
-        {
-          "ticker": "DIA",
-          "ticker_corr": 0.625,
-          "implied_dir": "bull",
-          "sector": null,
-          "entity": null
-        },
-        {
-          "ticker": "MS",
-          "ticker_corr": 0.584,
-          "implied_dir": "bull",
-          "sector": "02 Finance",
-          "entity": "MORGAN STANLEY"
-        },
-        {
-          "ticker": "IWM",
-          "ticker_corr": 0.578,
-          "implied_dir": "bull",
-          "sector": null,
-          "entity": null
-        },
-        {
-          "ticker": "GS",
-          "ticker_corr": 0.568,
-          "implied_dir": "bull",
-          "sector": "02 Finance",
-          "entity": "GOLDMAN SACHS GROUP INC"
-        },
-        {
-          "ticker": "SPY",
-          "ticker_corr": 0.566,
-          "implied_dir": "bull",
-          "sector": null,
-          "entity": null
-        }
-      ]
-    },
-    {
       "term": "used",
       "is_active_today": false,
       "today_z": null,
@@ -5110,7 +5118,126 @@
       "is_active_today": false
     }
   ],
-  "ticker_pressure": [],
+  "ticker_pressure": [
+    {
+      "ticker": "BKNG",
+      "sector": "01 Energy & Transportation",
+      "entity": "Booking Holdings Inc.",
+      "fund_score": null,
+      "inbound": [
+        {
+          "term": "series",
+          "direction": "bull",
+          "today_z": 1.69,
+          "hit_rate": 0.545
+        }
+      ]
+    },
+    {
+      "ticker": "BLK",
+      "sector": "02 Finance",
+      "entity": "BlackRock, Inc.",
+      "fund_score": 0.591,
+      "inbound": [
+        {
+          "term": "times",
+          "direction": "bull",
+          "today_z": 1.748,
+          "hit_rate": 0.5
+        }
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "sector": "07 Trade & Services",
+      "entity": "Airbnb, Inc.",
+      "fund_score": 0.547,
+      "inbound": [
+        {
+          "term": "series",
+          "via": "BKNG",
+          "direction": "bull",
+          "today_z": 1.69,
+          "indirect": true
+        }
+      ]
+    },
+    {
+      "ticker": "DIA",
+      "sector": null,
+      "entity": null,
+      "fund_score": null,
+      "inbound": [
+        {
+          "term": "times",
+          "via": "BLK",
+          "direction": "bull",
+          "today_z": 1.748,
+          "indirect": true
+        }
+      ]
+    },
+    {
+      "ticker": "MS",
+      "sector": "02 Finance",
+      "entity": "MORGAN STANLEY",
+      "fund_score": 0.422,
+      "inbound": [
+        {
+          "term": "times",
+          "via": "BLK",
+          "direction": "bull",
+          "today_z": 1.748,
+          "indirect": true
+        }
+      ]
+    },
+    {
+      "ticker": "IWM",
+      "sector": null,
+      "entity": null,
+      "fund_score": null,
+      "inbound": [
+        {
+          "term": "times",
+          "via": "BLK",
+          "direction": "bull",
+          "today_z": 1.748,
+          "indirect": true
+        }
+      ]
+    },
+    {
+      "ticker": "GS",
+      "sector": "02 Finance",
+      "entity": "GOLDMAN SACHS GROUP INC",
+      "fund_score": 0.437,
+      "inbound": [
+        {
+          "term": "times",
+          "via": "BLK",
+          "direction": "bull",
+          "today_z": 1.748,
+          "indirect": true
+        }
+      ]
+    },
+    {
+      "ticker": "SPY",
+      "sector": null,
+      "entity": null,
+      "fund_score": null,
+      "inbound": [
+        {
+          "term": "times",
+          "via": "BLK",
+          "direction": "bull",
+          "today_z": 1.748,
+          "indirect": true
+        }
+      ]
+    }
+  ],
   "quality": {
     "data_window_days": 180,
     "stock_signals": 168,
