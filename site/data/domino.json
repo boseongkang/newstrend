@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T01:26:35+00:00",
+  "generated_at": "2026-12-07T10:03:54+00:00",
   "source": {
-    "signal_corr_updated": "2026-12-07T01:25:41Z",
+    "signal_corr_updated": "2026-12-07T10:03:07Z",
     "n_pairs_total": 2640,
     "n_dates": 180,
     "prices_tickers": 91,
@@ -20,8 +20,66 @@
     },
     "active_z_threshold": 1.5
   },
-  "active_terms": {},
+  "active_terms": {
+    "nasdaq": 2.23,
+    "real": 1.525,
+    "trading": 4.422,
+    "nyse": 21.362,
+    "getting": 2.251,
+    "round": 3.412,
+    "agent": 3.606,
+    "available": 2.184,
+    "search": 11.911,
+    "different": 2.38,
+    "warning": 1.702,
+    "corporation": 3.606,
+    "generation": 1.892,
+    "plus": 1.614,
+    "finally": 3.385
+  },
   "stock_chains": [
+    {
+      "term": "trading",
+      "is_active_today": true,
+      "today_z": 4.422,
+      "hop1": {
+        "ticker": "ROKU",
+        "sector": "06 Technology",
+        "entity": "ROKU, INC",
+        "corr": 0.4031,
+        "lag": -1,
+        "hit_rate": 0.571,
+        "direction": "bull",
+        "avg_ret_1d": 2.647,
+        "confidence": 0.394
+      },
+      "hop2": []
+    },
+    {
+      "term": "real",
+      "is_active_today": true,
+      "today_z": 1.525,
+      "hop1": {
+        "ticker": "ABNB",
+        "sector": "07 Trade & Services",
+        "entity": "Airbnb, Inc.",
+        "corr": 0.3113,
+        "lag": -3,
+        "hit_rate": 0.571,
+        "direction": "bull",
+        "avg_ret_1d": 2.293,
+        "confidence": 0.362
+      },
+      "hop2": [
+        {
+          "ticker": "BKNG",
+          "ticker_corr": 0.557,
+          "implied_dir": "bull",
+          "sector": "01 Energy & Transportation",
+          "entity": "Booking Holdings Inc."
+        }
+      ]
+    },
     {
       "term": "democrats",
       "is_active_today": false,
@@ -2593,23 +2651,6 @@
       ]
     },
     {
-      "term": "trading",
-      "is_active_today": false,
-      "today_z": null,
-      "hop1": {
-        "ticker": "ROKU",
-        "sector": "06 Technology",
-        "entity": "ROKU, INC",
-        "corr": 0.4031,
-        "lag": -1,
-        "hit_rate": 0.571,
-        "direction": "bull",
-        "avg_ret_1d": 2.647,
-        "confidence": 0.394
-      },
-      "hop2": []
-    },
-    {
       "term": "network",
       "is_active_today": false,
       "today_z": null,
@@ -3962,31 +4003,6 @@
       ]
     },
     {
-      "term": "real",
-      "is_active_today": false,
-      "today_z": null,
-      "hop1": {
-        "ticker": "ABNB",
-        "sector": "07 Trade & Services",
-        "entity": "Airbnb, Inc.",
-        "corr": 0.3113,
-        "lag": -3,
-        "hit_rate": 0.571,
-        "direction": "bull",
-        "avg_ret_1d": 2.293,
-        "confidence": 0.362
-      },
-      "hop2": [
-        {
-          "ticker": "BKNG",
-          "ticker_corr": 0.557,
-          "implied_dir": "bull",
-          "sector": "01 Energy & Transportation",
-          "entity": "Booking Holdings Inc."
-        }
-      ]
-    },
-    {
       "term": "central",
       "is_active_today": false,
       "today_z": null,
@@ -4883,7 +4899,51 @@
       "is_active_today": false
     }
   ],
-  "ticker_pressure": [],
+  "ticker_pressure": [
+    {
+      "ticker": "ROKU",
+      "sector": "06 Technology",
+      "entity": "ROKU, INC",
+      "fund_score": 0.371,
+      "inbound": [
+        {
+          "term": "trading",
+          "direction": "bull",
+          "today_z": 4.422,
+          "hit_rate": 0.571
+        }
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "sector": "07 Trade & Services",
+      "entity": "Airbnb, Inc.",
+      "fund_score": 0.547,
+      "inbound": [
+        {
+          "term": "real",
+          "direction": "bull",
+          "today_z": 1.525,
+          "hit_rate": 0.571
+        }
+      ]
+    },
+    {
+      "ticker": "BKNG",
+      "sector": "01 Energy & Transportation",
+      "entity": "Booking Holdings Inc.",
+      "fund_score": null,
+      "inbound": [
+        {
+          "term": "real",
+          "via": "ABNB",
+          "direction": "bull",
+          "today_z": 1.525,
+          "indirect": true
+        }
+      ]
+    }
+  ],
   "quality": {
     "data_window_days": 180,
     "stock_signals": 173,
@@ -4900,8 +4960,8 @@
     "history_weeks": 24
   },
   "history_update": {
-    "appended": true,
-    "week": "2026-W50",
-    "total": 24
+    "appended": false,
+    "reason": "same_week",
+    "week": "2026-W50"
   }
 }
