@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:50:24Z",
+  "updated": "2026-12-09T23:37:25Z",
   "taint": {
     "calibrator_live_window": [
       "2026-05-16",
@@ -31,8 +31,8 @@
         "start": "2026-10-18",
         "end": null,
         "cause": "sentiment pillar dark (last date 2026-09-04 = partial day, filtered_score null 90/90), trends.json holes 09-05\u219209-17 and 09-25\u219210-16 (news z-scores over a non-contiguous series), ticker_weights.json refit on that gappy history. Close this window after FinBERT catch-up + trends backfill are verified.",
-        "n_folds_affected": 32,
-        "n_records_affected": 1248
+        "n_folds_affected": 33,
+        "n_records_affected": 1276
       }
     ],
     "windows_note": "every window listed here (incl. the calibrator one) marks snapshots that are NOT fixed-system forward results; exclude them from any evaluation claim. ticker_weights.json / ticker_analysis / signal_corr are refit daily on realized outcomes for ALL snapshots since 2026-05-25 (see CLAUDE.md 'Unrecorded drift channel')."
@@ -41,14 +41,14 @@
     "version": "v1",
     "pass": false,
     "criterion": "paired per-fold (system \u2212 always-buy) alpha > 0 with Newey-West p<0.05, and system alpha > 0",
-    "system_alpha_pct": -0.363,
-    "always_buy_alpha_pct": 0.2841,
-    "system_alpha_p": 0.1295,
-    "paired_diff_pp": -0.6471,
-    "paired_t": -1.9878,
-    "paired_p": 0.0468,
-    "paired_n_folds": 117,
-    "reason": "FAIL: paired (system \u2212 always-buy) alpha -0.65pp, NW p=0.0468 (system -0.36%, buy +0.28%)",
+    "system_alpha_pct": -0.3651,
+    "always_buy_alpha_pct": 0.2828,
+    "system_alpha_p": 0.124,
+    "paired_diff_pp": -0.6479,
+    "paired_t": -2.0073,
+    "paired_p": 0.0447,
+    "paired_n_folds": 118,
+    "reason": "FAIL: paired (system \u2212 always-buy) alpha -0.65pp, NW p=0.0447 (system -0.37%, buy +0.28%)",
     "long_vs_universe": {
       "criterion": "per-fold mean fwd_5d(long picks) \u2212 mean fwd_5d(all deduped records in fold, HOLD included), Newey-West t-test across folds; measurement only, not part of the gate",
       "buy_watch": {
@@ -56,12 +56,12 @@
           "BUY",
           "WATCH"
         ],
-        "mean_diff_pp": -0.406,
-        "nw_t": -1.437,
-        "nw_p": 0.1508,
-        "n_folds": 117,
-        "n_long": 3031,
-        "n_universe": 10089
+        "mean_diff_pp": -0.412,
+        "nw_t": -1.469,
+        "nw_p": 0.1419,
+        "n_folds": 118,
+        "n_long": 3054,
+        "n_universe": 10178
       },
       "buy_only": {
         "long_set": [
@@ -80,59 +80,59 @@
     "note": "FAILED redesign (2026-08-06) \u2014 \uc815\ubc00\ub3c4 \uac1c\uc120 \uc2e4\ud328\ub85c \uc6d0\ubcf5. docs/gate_v2_definition.md \uacb0\uacfc \uc808 + checkpoint_registration.json GATE-V2 \ud56d\ubaa9 \ucc38\uc870. \ud310\uc815\uc740 v1\uacfc \ub3d9\uc77c(FAIL)\uc774\ubbc0\ub85c \uc6d0\ubcf5\uc740 \uc815\ubc00\ub3c4 \uadfc\uac70.",
     "definition": "docs/gate_v2_definition.md (frozen aff11ec6d)",
     "pass": false,
-    "paired_diff_pp": -0.6003,
-    "paired_t": -1.0728,
-    "paired_p": 0.2834,
-    "paired_n_folds": 117,
-    "n_pairs": 4178,
-    "n_sector_basket_pairs": 2398,
-    "reason": "FAIL: sector-matched paired alpha -0.60pp, NW p=0.2834 (4178 pairs, 117 folds)"
+    "paired_diff_pp": -0.5929,
+    "paired_t": -1.0681,
+    "paired_p": 0.2855,
+    "paired_n_folds": 118,
+    "n_pairs": 4206,
+    "n_sector_basket_pairs": 2404,
+    "reason": "FAIL: sector-matched paired alpha -0.59pp, NW p=0.2855 (4206 pairs, 118 folds)"
   },
   "walk_forward": {
-    "n_folds": 117,
-    "total_test_n": 4178,
-    "pooled_accuracy": 0.4742,
+    "n_folds": 118,
+    "total_test_n": 4206,
+    "pooled_accuracy": 0.4727,
     "pooled_ci_95": [
-      0.459,
-      0.4893
+      0.4576,
+      0.4878
     ],
-    "pooled_market_up_rate": 0.5108,
+    "pooled_market_up_rate": 0.5093,
     "pooled_edge_vs_buy_pp": -3.66,
-    "pooled_edge_vs_coin_pp": -2.58,
-    "z_vs_coin": -3.3417,
-    "p_vs_coin": 0.0008,
+    "pooled_edge_vs_coin_pp": -2.73,
+    "z_vs_coin": -3.5464,
+    "p_vs_coin": 0.0004,
     "accuracy_nw": {
-      "mean_fold_accuracy": 0.4703,
-      "t_vs_coin": -1.4698,
-      "p_vs_coin": 0.1416,
+      "mean_fold_accuracy": 0.4685,
+      "t_vs_coin": -1.5661,
+      "p_vs_coin": 0.1173,
       "nw_lag": 4
     },
     "alpha": {
-      "per_trade_mean_pct": -0.363,
-      "per_trade_t": -1.5159,
-      "per_trade_p": 0.1295,
-      "per_trade_t_iid": -2.1709,
-      "per_trade_p_iid": 0.0299,
+      "per_trade_mean_pct": -0.3651,
+      "per_trade_t": -1.538,
+      "per_trade_p": 0.124,
+      "per_trade_t_iid": -2.202,
+      "per_trade_p_iid": 0.0277,
       "nw_lag": 4,
-      "portfolio_mean_pct": -0.3726,
-      "portfolio_t": -1.1423,
-      "portfolio_p": 0.2533,
-      "n_folds_with_alpha": 117
+      "portfolio_mean_pct": -0.3688,
+      "portfolio_t": -1.1397,
+      "portfolio_p": 0.2544,
+      "n_folds_with_alpha": 118
     },
     "by_regime": {
       "NEUTRAL": {
-        "n": 1240,
-        "n_folds": 32,
-        "accuracy": 0.4758,
+        "n": 1268,
+        "n_folds": 33,
+        "accuracy": 0.4708,
         "ci_95": [
-          0.4481,
-          0.5036
+          0.4435,
+          0.4983
         ],
-        "z_vs_coin": -1.7039,
-        "p_vs_coin": 0.0884,
-        "alpha_per_trade_mean_pct": -0.2848,
-        "alpha_t_stat": -1.0202,
-        "alpha_p_value": 0.3076,
+        "z_vs_coin": -2.0781,
+        "p_vs_coin": 0.0377,
+        "alpha_per_trade_mean_pct": -0.2947,
+        "alpha_t_stat": -1.0884,
+        "alpha_p_value": 0.2764,
         "provisional": false
       },
       "OVERSOLD-BOUNCE": {
@@ -2872,6 +2872,29 @@
         "alpha_portfolio_pct": -0.432,
         "test_date": "2026-12-01",
         "train_dates": 116
+      },
+      {
+        "n": 28,
+        "n_correct": 7,
+        "accuracy": 0.25,
+        "ci_95": [
+          0.1268,
+          0.4336
+        ],
+        "avg_return_pct": -1.798,
+        "market_up_rate": 0.2857,
+        "edge_vs_buy_pp": -3.57,
+        "edge_vs_coin_pp": -25.0,
+        "edge_vs_best_pp": -46.43,
+        "best_naive": 0.7143,
+        "z_vs_coin": -2.6458,
+        "p_vs_coin": 0.0082,
+        "regime": "NEUTRAL",
+        "spy_5d_pct": -1.93,
+        "alpha_per_trade_pct": -0.611,
+        "alpha_portfolio_pct": 0.078,
+        "test_date": "2026-12-02",
+        "train_dates": 117
       }
     ]
   },
@@ -2880,89 +2903,89 @@
       "main_system": {
         "period": {
           "start": "2026-04-17",
-          "end": "2026-12-08"
+          "end": "2026-12-09"
         },
-        "return_pct": -5.41,
+        "return_pct": -6.28,
         "initial": 10000.0,
-        "final": 9459.25,
-        "avg_invested_pct": 77.0,
+        "final": 9371.98,
+        "avg_invested_pct": 77.1,
         "cost_assumption": {
           "bps_one_way": 5,
-          "turnover": 180542.89,
-          "cost_pct": 0.9,
+          "turnover": 181461.43,
+          "cost_pct": 0.91,
           "note": "paper_trade.py books no fees; applied here only"
         },
         "regime": "RISK-ON",
         "benchmarks": {
           "SPY": {
-            "return_pct": 2.18,
-            "alpha_pct": -7.84,
+            "return_pct": 2.29,
+            "alpha_pct": -8.81,
             "alpha_def": "strategy_return \u2212 \u03a3 exposure_t \u00d7 benchmark_return_t (time-weighted)",
-            "alpha_after_cost_pct": -8.74,
-            "benchmark_leg_tw_pct": 2.43,
-            "alpha_avg_exposure_pct": -7.08,
-            "alpha_raw_pct": -7.58,
-            "exposure_used": 0.77
+            "alpha_after_cost_pct": -9.72,
+            "benchmark_leg_tw_pct": 2.53,
+            "alpha_avg_exposure_pct": -8.04,
+            "alpha_raw_pct": -8.57,
+            "exposure_used": 0.771
           },
           "QQQ": {
-            "return_pct": 0.33,
-            "alpha_pct": -7.11,
+            "return_pct": 1.08,
+            "alpha_pct": -8.69,
             "alpha_def": "strategy_return \u2212 \u03a3 exposure_t \u00d7 benchmark_return_t (time-weighted)",
-            "alpha_after_cost_pct": -8.01,
-            "benchmark_leg_tw_pct": 1.7,
-            "alpha_avg_exposure_pct": -5.66,
-            "alpha_raw_pct": -5.74,
-            "exposure_used": 0.77
+            "alpha_after_cost_pct": -9.59,
+            "benchmark_leg_tw_pct": 2.41,
+            "alpha_avg_exposure_pct": -7.11,
+            "alpha_raw_pct": -7.36,
+            "exposure_used": 0.771
           }
         }
       },
       "conservative": {
         "period": {
           "start": "2026-04-17",
-          "end": "2026-12-08"
+          "end": "2026-12-09"
         },
-        "return_pct": -5.58,
+        "return_pct": -6.43,
         "initial": 10000.0,
-        "final": 9442.08,
-        "avg_invested_pct": 72.5,
+        "final": 9357.07,
+        "avg_invested_pct": 72.6,
         "cost_assumption": {
           "bps_one_way": 5,
-          "turnover": 173525.73,
+          "turnover": 174444.27,
           "cost_pct": 0.87,
           "note": "paper_trade.py books no fees; applied here only"
         },
         "regime": "RISK-ON",
         "benchmarks": {
           "SPY": {
-            "return_pct": 2.18,
-            "alpha_pct": -6.28,
+            "return_pct": 2.29,
+            "alpha_pct": -7.23,
             "alpha_def": "strategy_return \u2212 \u03a3 exposure_t \u00d7 benchmark_return_t (time-weighted)",
-            "alpha_after_cost_pct": -7.15,
-            "benchmark_leg_tw_pct": 0.71,
-            "alpha_avg_exposure_pct": -7.16,
-            "alpha_raw_pct": -7.76,
-            "exposure_used": 0.725
+            "alpha_after_cost_pct": -8.1,
+            "benchmark_leg_tw_pct": 0.8,
+            "alpha_avg_exposure_pct": -8.09,
+            "alpha_raw_pct": -8.72,
+            "exposure_used": 0.726
           },
           "QQQ": {
-            "return_pct": 0.33,
-            "alpha_pct": -4.37,
+            "return_pct": 1.08,
+            "alpha_pct": -5.85,
             "alpha_def": "strategy_return \u2212 \u03a3 exposure_t \u00d7 benchmark_return_t (time-weighted)",
-            "alpha_after_cost_pct": -5.24,
-            "benchmark_leg_tw_pct": -1.21,
-            "alpha_avg_exposure_pct": -5.82,
-            "alpha_raw_pct": -5.91,
-            "exposure_used": 0.725
+            "alpha_after_cost_pct": -6.72,
+            "benchmark_leg_tw_pct": -0.58,
+            "alpha_avg_exposure_pct": -7.21,
+            "alpha_raw_pct": -7.51,
+            "exposure_used": 0.726
           }
         }
       },
       "aggressive": {
         "period": {
           "start": "2026-04-17",
-          "end": "2026-12-08"
+          "end": "2026-12-09"
         },
-        "return_pct": -4.42,
+        "return_pct": -5.1,
         "initial": 10000.0,
-        "final": 9558.08,
+        "final": 9490.24,
         "avg_invested_pct": 79.8,
         "cost_assumption": {
           "bps_one_way": 5,
@@ -2973,23 +2996,23 @@
         "regime": "RISK-ON",
         "benchmarks": {
           "SPY": {
-            "return_pct": 2.18,
-            "alpha_pct": -7.26,
+            "return_pct": 2.29,
+            "alpha_pct": -8.04,
             "alpha_def": "strategy_return \u2212 \u03a3 exposure_t \u00d7 benchmark_return_t (time-weighted)",
-            "alpha_after_cost_pct": -8.19,
-            "benchmark_leg_tw_pct": 2.84,
-            "alpha_avg_exposure_pct": -6.16,
-            "alpha_raw_pct": -6.6,
+            "alpha_after_cost_pct": -8.97,
+            "benchmark_leg_tw_pct": 2.94,
+            "alpha_avg_exposure_pct": -6.92,
+            "alpha_raw_pct": -7.39,
             "exposure_used": 0.798
           },
           "QQQ": {
-            "return_pct": 0.33,
-            "alpha_pct": -7.19,
+            "return_pct": 1.08,
+            "alpha_pct": -8.56,
             "alpha_def": "strategy_return \u2212 \u03a3 exposure_t \u00d7 benchmark_return_t (time-weighted)",
-            "alpha_after_cost_pct": -8.12,
-            "benchmark_leg_tw_pct": 2.77,
-            "alpha_avg_exposure_pct": -4.68,
-            "alpha_raw_pct": -4.75,
+            "alpha_after_cost_pct": -9.49,
+            "benchmark_leg_tw_pct": 3.46,
+            "alpha_avg_exposure_pct": -5.96,
+            "alpha_raw_pct": -6.18,
             "exposure_used": 0.798
           }
         }
@@ -2998,48 +3021,48 @@
   },
   "baselines": {
     "system": {
-      "pooled_accuracy": 0.4742,
+      "pooled_accuracy": 0.4727,
       "pooled_ci_95": [
-        0.459,
-        0.4893
+        0.4576,
+        0.4878
       ],
-      "alpha_per_trade_pct": -0.363,
-      "total_test_n": 4178,
-      "n_folds": 117
+      "alpha_per_trade_pct": -0.3651,
+      "total_test_n": 4206,
+      "n_folds": 118
     },
     "baselines": {
       "always_buy": {
-        "pooled_accuracy": 0.5108,
-        "alpha_per_trade_pct": 0.2841
+        "pooled_accuracy": 0.5093,
+        "alpha_per_trade_pct": 0.2828
       },
       "always_sell": {
-        "pooled_accuracy": 0.489,
-        "alpha_per_trade_pct": -0.2841
+        "pooled_accuracy": 0.4905,
+        "alpha_per_trade_pct": -0.2828
       },
       "random_42": {
-        "pooled_accuracy": 0.5,
-        "alpha_per_trade_pct": 0.1523
+        "pooled_accuracy": 0.5005,
+        "alpha_per_trade_pct": 0.1577
       },
       "random_99": {
-        "pooled_accuracy": 0.5053,
-        "alpha_per_trade_pct": -0.0214
+        "pooled_accuracy": 0.505,
+        "alpha_per_trade_pct": -0.0256
       }
     },
     "edge": {
       "vs_best_baseline": "always_buy",
-      "best_baseline_accuracy": 0.5108,
+      "best_baseline_accuracy": 0.5093,
       "edge_pp": -3.66,
-      "z": -4.7326,
+      "z": -4.7481,
       "p_value": 0.0
     },
     "by_regime": {
       "NEUTRAL": {
-        "system_accuracy": 0.4758,
+        "system_accuracy": 0.4708,
         "best_baseline": "random_42",
-        "best_baseline_accuracy": 0.5121,
-        "edge_pp": -3.63,
+        "best_baseline_accuracy": 0.5134,
+        "edge_pp": -4.26,
         "provisional": false,
-        "n": 1240
+        "n": 1268
       },
       "OVERSOLD-BOUNCE": {
         "system_accuracy": 0.5865,
@@ -3068,20 +3091,20 @@
     }
   },
   "verdict": [
-    "Accuracy 47.4% not significantly different from 50% (p=0.1416)",
-    "Alpha -0.36% not significant (p=0.1295)",
+    "Accuracy 47.3% not significantly different from 50% (p=0.1173)",
+    "Alpha -0.37% not significant (p=0.1240)",
     "Edge vs always_buy: -3.7pp (p=0.0000)",
-    "Gate: FAIL: paired (system \u2212 always-buy) alpha -0.65pp, NW p=0.0468 (system -0.36%, buy +0.28%)",
-    "Gate v2 (failed redesign, reference): FAIL: sector-matched paired alpha -0.60pp, NW p=0.2834 (4178 pairs, 117 folds)"
+    "Gate: FAIL: paired (system \u2212 always-buy) alpha -0.65pp, NW p=0.0447 (system -0.37%, buy +0.28%)",
+    "Gate v2 (failed redesign, reference): FAIL: sector-matched paired alpha -0.59pp, NW p=0.2855 (4206 pairs, 118 folds)"
   ],
   "alerts": [],
   "regime_warnings": [],
   "data_sufficiency": {
-    "total_test_n": 4178,
+    "total_test_n": 4206,
     "target_n": 1785,
-    "progress_pct": 234.1,
-    "delta_n_since_last": 0,
-    "n_folds": 117,
+    "progress_pct": 235.6,
+    "delta_n_since_last": 28,
+    "n_folds": 118,
     "regimes_tested": [
       "NEUTRAL",
       "OVERSOLD-BOUNCE",
