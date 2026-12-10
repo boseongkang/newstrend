@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T23:37:24Z",
+  "updated": "2026-12-10T09:56:33Z",
   "week": "2026-W49",
   "week_summary": {
     "week": "2026-W49",
-    "n": 269,
-    "avg_abs_gap_pct": 5.346,
-    "avg_signed_gap_pct": 1.891,
-    "directional_acc": 0.208
+    "n": 270,
+    "avg_abs_gap_pct": 5.342,
+    "avg_signed_gap_pct": 1.899,
+    "directional_acc": 0.207
   },
   "trade_summary": {
     "strategies": {
@@ -74,9 +74,9 @@
     {
       "dimension": "by_action",
       "bucket": "HOLD",
-      "n": 8490,
+      "n": 8491,
       "avg_abs_gap_pct": 5.566,
-      "avg_signed_gap_pct": -0.288,
+      "avg_signed_gap_pct": -0.287,
       "directional_acc": 0.169,
       "severity": 12.186,
       "reason": "|gap|=5.57% \u00b7 dir_acc=17%"
@@ -84,11 +84,11 @@
     {
       "dimension": "by_sector",
       "bucket": "Technology",
-      "n": 6588,
-      "avg_abs_gap_pct": 7.014,
-      "avg_signed_gap_pct": 0.104,
+      "n": 6589,
+      "avg_abs_gap_pct": 7.013,
+      "avg_signed_gap_pct": 0.105,
       "directional_acc": 0.259,
-      "severity": 11.834,
+      "severity": 11.833,
       "reason": "|gap|=7.01% \u00b7 dir_acc=26%"
     },
     {
@@ -104,17 +104,17 @@
     {
       "dimension": "by_volatility",
       "bucket": "high",
-      "n": 9031,
-      "avg_abs_gap_pct": 6.815,
-      "avg_signed_gap_pct": -0.02,
-      "directional_acc": 0.269,
-      "severity": 11.435,
-      "reason": "|gap|=6.82% \u00b7 dir_acc=27%"
+      "n": 9032,
+      "avg_abs_gap_pct": 6.814,
+      "avg_signed_gap_pct": -0.019,
+      "directional_acc": 0.268,
+      "severity": 11.454,
+      "reason": "|gap|=6.81% \u00b7 dir_acc=27%"
     },
     {
       "dimension": "by_confidence",
       "bucket": "[0.0, 0.5)",
-      "n": 6598,
+      "n": 6599,
       "avg_abs_gap_pct": 5.236,
       "avg_signed_gap_pct": -0.715,
       "directional_acc": 0.244,
@@ -126,16 +126,16 @@
     {
       "id": "action_HOLD",
       "target": "HOLD action calibration",
-      "issue": "|gap|=5.57% (n=8490); system predicts lower than reality.",
+      "issue": "|gap|=5.57% (n=8491); system predicts lower than reality.",
       "suggestion": "Re-check HOLD action mapping to predicted_return heuristic.",
       "severity": 12.186
     },
     {
       "id": "sector_Technology",
       "target": "sector Technology",
-      "issue": "|gap|=7.01% across this sector (n=6588).",
+      "issue": "|gap|=7.01% across this sector (n=6589).",
       "suggestion": "Audit the pillar that's largest contributor to Technology-sector calls; defer untested signals.",
-      "severity": 11.834
+      "severity": 11.833
     },
     {
       "id": "conf_[0.5, 0.7)",
@@ -147,14 +147,14 @@
     {
       "id": "vol_high",
       "target": "volatility tier high",
-      "issue": "|gap|=6.82% at this vol level (n=9031).",
+      "issue": "|gap|=6.81% at this vol level (n=9032).",
       "suggestion": "Tighten stop-loss / shrink position when HV20 is in 'high' tier.",
-      "severity": 11.435
+      "severity": 11.454
     },
     {
       "id": "conf_[0.0, 0.5)",
       "target": "confidence band [0.0, 0.5)",
-      "issue": "|gap|=5.24% in this band (n=6598).",
+      "issue": "|gap|=5.24% in this band (n=6599).",
       "suggestion": "Add confidence-conditional position sizing \u2014 smaller bets in this band.",
       "severity": 10.356
     },
@@ -170,10 +170,10 @@
     "available": true,
     "this_week": {
       "week": "2026-W49",
-      "n": 269,
-      "avg_abs_gap_pct": 5.346,
-      "avg_signed_gap_pct": 1.891,
-      "directional_acc": 0.208
+      "n": 270,
+      "avg_abs_gap_pct": 5.342,
+      "avg_signed_gap_pct": 1.899,
+      "directional_acc": 0.207
     },
     "last_week": {
       "week": "2026-W48",
@@ -182,10 +182,10 @@
       "avg_signed_gap_pct": -3.458,
       "directional_acc": 0.4
     },
-    "delta_abs_gap_pct": -1.053,
-    "delta_signed_gap_pct": 5.349,
+    "delta_abs_gap_pct": -1.057,
+    "delta_signed_gap_pct": 5.357,
     "direction": "improved",
-    "improvement_pct": 16.46
+    "improvement_pct": 16.52
   },
-  "calibration_runs_total": 970
+  "calibration_runs_total": 971
 }
