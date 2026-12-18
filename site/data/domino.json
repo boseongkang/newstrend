@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T01:26:43+00:00",
+  "generated_at": "2026-12-18T06:51:24+00:00",
   "source": {
-    "signal_corr_updated": "2026-12-18T01:25:45Z",
+    "signal_corr_updated": "2026-12-18T06:50:36Z",
     "n_pairs_total": 2930,
     "n_dates": 180,
     "prices_tickers": 91,
@@ -20,8 +20,48 @@
     },
     "active_z_threshold": 1.5
   },
-  "active_terms": {},
+  "active_terms": {
+    "gold": 2.285,
+    "extension": 1.947,
+    "japan": 1.622,
+    "peace": 1.928,
+    "securities": 2.397,
+    "tehran": 11.371,
+    "equity": 2.866,
+    "futures": 2.474,
+    "boom": 2.52,
+    "retail": 1.815,
+    "exports": 1.677,
+    "storage": 3.423,
+    "expansion": 1.767,
+    "battery": 4.019
+  },
   "stock_chains": [
+    {
+      "term": "gold",
+      "is_active_today": true,
+      "today_z": 2.285,
+      "hop1": {
+        "ticker": "MDB",
+        "sector": "06 Technology",
+        "entity": "MongoDB, Inc.",
+        "corr": 0.3541,
+        "lag": -2,
+        "hit_rate": 0.5,
+        "direction": "bull",
+        "avg_ret_1d": -0.421,
+        "confidence": 0.372
+      },
+      "hop2": [
+        {
+          "ticker": "DDOG",
+          "ticker_corr": 0.526,
+          "implied_dir": "bull",
+          "sector": "06 Technology",
+          "entity": "Datadog, Inc."
+        }
+      ]
+    },
     {
       "term": "research",
       "is_active_today": false,
@@ -4262,31 +4302,6 @@
       "hop2": []
     },
     {
-      "term": "gold",
-      "is_active_today": false,
-      "today_z": null,
-      "hop1": {
-        "ticker": "MDB",
-        "sector": "06 Technology",
-        "entity": "MongoDB, Inc.",
-        "corr": 0.3541,
-        "lag": -2,
-        "hit_rate": 0.5,
-        "direction": "bull",
-        "avg_ret_1d": -0.421,
-        "confidence": 0.372
-      },
-      "hop2": [
-        {
-          "ticker": "DDOG",
-          "ticker_corr": 0.526,
-          "implied_dir": "bull",
-          "sector": "06 Technology",
-          "entity": "Datadog, Inc."
-        }
-      ]
-    },
-    {
       "term": "models",
       "is_active_today": false,
       "today_z": null,
@@ -5764,7 +5779,37 @@
       "is_active_today": false
     }
   ],
-  "ticker_pressure": [],
+  "ticker_pressure": [
+    {
+      "ticker": "MDB",
+      "sector": "06 Technology",
+      "entity": "MongoDB, Inc.",
+      "fund_score": 0.284,
+      "inbound": [
+        {
+          "term": "gold",
+          "direction": "bull",
+          "today_z": 2.285,
+          "hit_rate": 0.5
+        }
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "sector": "06 Technology",
+      "entity": "Datadog, Inc.",
+      "fund_score": 0.443,
+      "inbound": [
+        {
+          "term": "gold",
+          "via": "MDB",
+          "direction": "bull",
+          "today_z": 2.285,
+          "indirect": true
+        }
+      ]
+    }
+  ],
   "quality": {
     "data_window_days": 180,
     "stock_signals": 193,
