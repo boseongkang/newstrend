@@ -1,52 +1,52 @@
 {
- "week": "2026-W50",
- "generated_at": "2026-12-12T02:26:10Z",
+ "week": "2026-W51",
+ "generated_at": "2026-12-19T01:34:35Z",
  "status": {
-  "forward_alpha_pct": -0.3488,
+  "forward_alpha_pct": -0.3407,
   "forward_alpha_ci95": [
-   -0.809,
-   0.111
+   -0.783,
+   0.101
   ],
-  "forward_alpha_p_nw": 0.1358,
+  "forward_alpha_p_nw": 0.1296,
   "live_sentiment": {
    "since": "2026-08-06",
-   "n_folds": 52,
-   "alpha_pct": 0.147
+   "n_folds": 57,
+   "alpha_pct": 0.204
   },
   "gate": {
    "pass": false,
-   "reason": "FAIL: paired (system − always-buy) alpha -0.65pp, NW p=0.0420 (system -0.35%, buy +0.30%)",
-   "paired_diff_pp": -0.6456,
-   "paired_p": 0.042
+   "reason": "FAIL: paired (system − always-buy) alpha -0.63pp, NW p=0.0383 (system -0.34%, buy +0.29%)",
+   "paired_diff_pp": -0.6326,
+   "paired_p": 0.0383
   },
-  "n_folds_total": 120
+  "n_folds_total": 125
  },
  "week_activity": {
   "n": 630,
-  "directional_acc": 0.17
+  "directional_acc": 0.21
  },
  "power": {
-  "n_folds": 120,
-  "fold_sd_pct": 2.197,
-  "rho1": 0.657,
-  "nw_sd_pct": 3.722,
+  "n_folds": 125,
+  "fold_sd_pct": 2.166,
+  "rho1": 0.658,
+  "nw_sd_pct": 3.674,
   "rows": [
    {
     "effect_pct": 0.2,
     "annualized": "~10%/yr",
-    "folds_needed": 1330,
-    "months_needed": 63.3
+    "folds_needed": 1296,
+    "months_needed": 61.7
    },
    {
     "effect_pct": 0.5,
     "annualized": "~28%/yr",
-    "folds_needed": 213,
-    "months_needed": 10.1
+    "folds_needed": 207,
+    "months_needed": 9.9
    },
    {
     "effect_pct": 1.0,
     "annualized": "~65%/yr",
-    "folds_needed": 53,
+    "folds_needed": 52,
     "months_needed": 2.5
    }
   ],
@@ -56,7 +56,7 @@
   "id": "CP-2026-11-01",
   "registered_at": "2026-08-05T22:10:00Z",
   "decision_date": "2026-11-01",
-  "elapsed_folds": 52,
+  "elapsed_folds": 57,
   "expected_folds": 61,
   "mde_pct": 1.26,
   "rule_summary": "2026-11-01에 live-sentiment forward alpha 점추정이 양수가 아니면 → 탐색 중단. 근거: 이 표본으로는 현실적 크기의 엣지 유무를 판정할 수 없고, 무기한 대기의 기대 가치가 음수이므로 중단한다. 이는 '엣지가 없음이 증명됐다'가 아니라 '이 설계로는 알 수 없다'이다."
@@ -65,94 +65,94 @@
   "warning": "벤치마크를 이기지 못하는 것으로 확인된 시스템의 출력. 검증 대상이지 추천이 아님.",
   "items": [
    {
-    "ticker": "CHTR",
-    "action": "REDUCE",
-    "confidence": 0.26,
+    "ticker": "CVX",
+    "action": "BUY",
+    "confidence": 0.95,
     "count": 6
    },
    {
-    "ticker": "EBAY",
+    "ticker": "AAPL",
     "action": "BUY",
-    "confidence": 0.892,
-    "count": 4
-   },
-   {
-    "ticker": "MSFT",
-    "action": "BUY",
-    "confidence": 0.889,
-    "count": 3
+    "confidence": 0.932,
+    "count": 6
    },
    {
     "ticker": "INTC",
     "action": "SELL",
-    "confidence": 0.583,
-    "count": 3
+    "confidence": 0.6709999999999999,
+    "count": 6
    },
    {
-    "ticker": "CVX",
+    "ticker": "CHTR",
+    "action": "REDUCE",
+    "confidence": 0.257,
+    "count": 6
+   },
+   {
+    "ticker": "GILD",
     "action": "BUY",
-    "confidence": 0.907,
-    "count": 2
+    "confidence": 0.881,
+    "count": 5
+   },
+   {
+    "ticker": "JPM",
+    "action": "BUY",
+    "confidence": 0.916,
+    "count": 4
    },
    {
     "ticker": "USO",
     "action": "BUY",
     "confidence": 0.884,
-    "count": 2
-   },
-   {
-    "ticker": "ASML",
-    "action": "SELL",
-    "confidence": 0.853,
-    "count": 2
-   },
-   {
-    "ticker": "TSLA",
-    "action": "REDUCE",
-    "confidence": 0.581,
-    "count": 2
-   },
-   {
-    "ticker": "PDD",
-    "action": "REDUCE",
-    "confidence": 0.318,
-    "count": 2
-   },
-   {
-    "ticker": "XOM",
-    "action": "BUY",
-    "confidence": 0.907,
-    "count": 1
+    "count": 4
    },
    {
     "ticker": "BLK",
     "action": "BUY",
     "confidence": 0.868,
-    "count": 1
-   },
-   {
-    "ticker": "AAPL",
-    "action": "BUY",
-    "confidence": 0.864,
-    "count": 1
+    "count": 4
    },
    {
     "ticker": "COST",
     "action": "BUY",
-    "confidence": 0.856,
-    "count": 1
+    "confidence": 0.868,
+    "count": 4
    },
    {
-    "ticker": "SBUX",
-    "action": "BUY",
-    "confidence": 0.841,
-    "count": 1
+    "ticker": "QCOM",
+    "action": "REDUCE",
+    "confidence": 0.75,
+    "count": 4
    },
    {
-    "ticker": "JPM",
+    "ticker": "TSLA",
+    "action": "REDUCE",
+    "confidence": 0.65,
+    "count": 4
+   },
+   {
+    "ticker": "AVGO",
+    "action": "REDUCE",
+    "confidence": 0.532,
+    "count": 4
+   },
+   {
+    "ticker": "EBAY",
     "action": "BUY",
-    "confidence": 0.839,
-    "count": 1
+    "confidence": 0.929,
+    "count": 3
+   },
+   {
+    "ticker": "XOM",
+    "action": "BUY",
+    "confidence": 0.924,
+    "count": 3
+   },
+   {
+    "ticker": "CRM",
+    "action": "BUY",
+    "confidence": 0.895,
+    "count": 3
    }
   ]
  },
