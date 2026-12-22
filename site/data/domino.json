@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T02:52:31+00:00",
+  "generated_at": "2026-12-22T09:16:12+00:00",
   "source": {
-    "signal_corr_updated": "2026-12-22T02:51:42Z",
+    "signal_corr_updated": "2026-12-22T09:15:12Z",
     "n_pairs_total": 2836,
     "n_dates": 180,
     "prices_tickers": 91,
@@ -20,8 +20,61 @@
     },
     "active_z_threshold": 1.5
   },
-  "active_terms": {},
+  "active_terms": {
+    "video": 1.623
+  },
   "stock_chains": [
+    {
+      "term": "video",
+      "is_active_today": true,
+      "today_z": 1.623,
+      "hop1": {
+        "ticker": "VRTX",
+        "sector": "03 Life Sciences",
+        "entity": "VERTEX PHARMACEUTICALS INC / MA",
+        "corr": 0.3014,
+        "lag": -2,
+        "hit_rate": 0.857,
+        "direction": "bull",
+        "avg_ret_1d": 1.183,
+        "confidence": 0.514
+      },
+      "hop2": []
+    },
+    {
+      "term": "video",
+      "is_active_today": true,
+      "today_z": 1.623,
+      "hop1": {
+        "ticker": "ETSY",
+        "sector": "07 Trade & Services",
+        "entity": "ETSY INC",
+        "corr": 0.3504,
+        "lag": -1,
+        "hit_rate": 0.714,
+        "direction": "bull",
+        "avg_ret_1d": 2.548,
+        "confidence": 0.453
+      },
+      "hop2": []
+    },
+    {
+      "term": "video",
+      "is_active_today": true,
+      "today_z": 1.623,
+      "hop1": {
+        "ticker": "BMRN",
+        "sector": "03 Life Sciences",
+        "entity": "BIOMARIN PHARMACEUTICAL INC",
+        "corr": 0.3176,
+        "lag": -1,
+        "hit_rate": 0.571,
+        "direction": "bull",
+        "avg_ret_1d": 1.084,
+        "confidence": 0.364
+      },
+      "hop2": []
+    },
     {
       "term": "research",
       "is_active_today": false,
@@ -602,23 +655,6 @@
           "entity": "Booking Holdings Inc."
         }
       ]
-    },
-    {
-      "term": "video",
-      "is_active_today": false,
-      "today_z": null,
-      "hop1": {
-        "ticker": "VRTX",
-        "sector": "03 Life Sciences",
-        "entity": "VERTEX PHARMACEUTICALS INC / MA",
-        "corr": 0.3014,
-        "lag": -2,
-        "hit_rate": 0.857,
-        "direction": "bull",
-        "avg_ret_1d": 1.183,
-        "confidence": 0.514
-      },
-      "hop2": []
     },
     {
       "term": "services",
@@ -1836,23 +1872,6 @@
         "direction": "bull",
         "avg_ret_1d": 1.787,
         "confidence": 0.456
-      },
-      "hop2": []
-    },
-    {
-      "term": "video",
-      "is_active_today": false,
-      "today_z": null,
-      "hop1": {
-        "ticker": "ETSY",
-        "sector": "07 Trade & Services",
-        "entity": "ETSY INC",
-        "corr": 0.3504,
-        "lag": -1,
-        "hit_rate": 0.714,
-        "direction": "bull",
-        "avg_ret_1d": 2.548,
-        "confidence": 0.453
       },
       "hop2": []
     },
@@ -5316,23 +5335,6 @@
       "hop2": []
     },
     {
-      "term": "video",
-      "is_active_today": false,
-      "today_z": null,
-      "hop1": {
-        "ticker": "BMRN",
-        "sector": "03 Life Sciences",
-        "entity": "BIOMARIN PHARMACEUTICAL INC",
-        "corr": 0.3176,
-        "lag": -1,
-        "hit_rate": 0.571,
-        "direction": "bull",
-        "avg_ret_1d": 1.084,
-        "confidence": 0.364
-      },
-      "hop2": []
-    },
-    {
       "term": "amazon",
       "is_active_today": false,
       "today_z": null,
@@ -6344,7 +6346,50 @@
       "is_active_today": false
     }
   ],
-  "ticker_pressure": [],
+  "ticker_pressure": [
+    {
+      "ticker": "VRTX",
+      "sector": "03 Life Sciences",
+      "entity": "VERTEX PHARMACEUTICALS INC / MA",
+      "fund_score": 0.64,
+      "inbound": [
+        {
+          "term": "video",
+          "direction": "bull",
+          "today_z": 1.623,
+          "hit_rate": 0.857
+        }
+      ]
+    },
+    {
+      "ticker": "ETSY",
+      "sector": "07 Trade & Services",
+      "entity": "ETSY INC",
+      "fund_score": null,
+      "inbound": [
+        {
+          "term": "video",
+          "direction": "bull",
+          "today_z": 1.623,
+          "hit_rate": 0.714
+        }
+      ]
+    },
+    {
+      "ticker": "BMRN",
+      "sector": "03 Life Sciences",
+      "entity": "BIOMARIN PHARMACEUTICAL INC",
+      "fund_score": 0.618,
+      "inbound": [
+        {
+          "term": "video",
+          "direction": "bull",
+          "today_z": 1.623,
+          "hit_rate": 0.571
+        }
+      ]
+    }
+  ],
   "quality": {
     "data_window_days": 180,
     "stock_signals": 215,
