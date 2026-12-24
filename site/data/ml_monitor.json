@@ -28199,10 +28199,30 @@
       "hash_ok": true,
       "ood": true,
       "unfreeze_ready": false
+    },
+    {
+      "updated": "2026-12-24T15:00:52Z",
+      "n_pred_total": 27740,
+      "n_evaluated": 26376,
+      "models": {
+        "RandomForest": {
+          "alpha": -0.214,
+          "p": 0.2019,
+          "n": 9241
+        },
+        "GradientBoosting": {
+          "alpha": -0.29,
+          "p": 0.0853,
+          "n": 9241
+        }
+      },
+      "hash_ok": true,
+      "ood": true,
+      "unfreeze_ready": false
     }
   ],
   "latest": {
-    "updated": "2026-12-24T11:49:52Z",
+    "updated": "2026-12-24T15:00:52Z",
     "baseline_date": "2026-05-25",
     "model_hashes": {
       "RandomForest": "a2947618dfbb05bd",
@@ -28215,33 +28235,33 @@
     },
     "prediction_log": {
       "total": 27740,
-      "evaluated": 26196,
-      "pending": 1544,
+      "evaluated": 26376,
+      "pending": 1364,
       "new_today": 0,
-      "newly_evaluated": 0
+      "newly_evaluated": 180
     },
     "forward": {
       "RandomForest": {
         "status": "tracking",
-        "n": 9151,
-        "n_raw": 13098,
+        "n": 9241,
+        "n_raw": 13188,
         "n_excluded_train_overlap": 90,
-        "n_folds": 102,
+        "n_folds": 103,
         "fold_unit": "trading-day anchor (weekend snapshots deduped to Friday)",
         "alpha_def": "signed_excess: (r\u2212SPY) for BUY, \u2212(r\u2212SPY) for SELL",
-        "cumulative_alpha_pct": -0.204,
+        "cumulative_alpha_pct": -0.214,
         "alpha_ci_95": [
-          -0.364,
-          -0.044
+          -0.373,
+          -0.055
         ],
         "alpha_ci_note": "per-trade CI, pseudo-replicated within a day \u2014 use alpha_t/alpha_p",
-        "alpha_t": -1.204,
-        "alpha_p": 0.2287,
+        "alpha_t": -1.276,
+        "alpha_p": 0.2019,
         "t_test": "newey_west_lag4_over_folds",
-        "alpha_t_iid": -1.906,
-        "alpha_p_iid": 0.0567,
+        "alpha_t_iid": -2.008,
+        "alpha_p_iid": 0.0446,
         "sig_status": "ok",
-        "cumulative_accuracy": 0.4812,
+        "cumulative_accuracy": 0.4841,
         "by_regime": {
           "RISK-ON": {
             "n": 4766,
@@ -28265,35 +28285,35 @@
             "provisional": false
           },
           "RISK-OFF": {
-            "n": 269,
-            "n_folds": 3,
-            "accuracy": 0.7993,
-            "alpha_mean_pct": 0.514,
+            "n": 359,
+            "n_folds": 4,
+            "accuracy": 0.7939,
+            "alpha_mean_pct": 0.085,
             "provisional": false
           }
         }
       },
       "GradientBoosting": {
         "status": "tracking",
-        "n": 9151,
-        "n_raw": 13098,
+        "n": 9241,
+        "n_raw": 13188,
         "n_excluded_train_overlap": 90,
-        "n_folds": 102,
+        "n_folds": 103,
         "fold_unit": "trading-day anchor (weekend snapshots deduped to Friday)",
         "alpha_def": "signed_excess: (r\u2212SPY) for BUY, \u2212(r\u2212SPY) for SELL",
-        "cumulative_alpha_pct": -0.279,
+        "cumulative_alpha_pct": -0.29,
         "alpha_ci_95": [
-          -0.439,
-          -0.119
+          -0.449,
+          -0.131
         ],
         "alpha_ci_note": "per-trade CI, pseudo-replicated within a day \u2014 use alpha_t/alpha_p",
-        "alpha_t": -1.635,
-        "alpha_p": 0.102,
+        "alpha_t": -1.721,
+        "alpha_p": 0.0853,
         "t_test": "newey_west_lag4_over_folds",
-        "alpha_t_iid": -2.433,
-        "alpha_p_iid": 0.015,
+        "alpha_t_iid": -2.544,
+        "alpha_p_iid": 0.011,
         "sig_status": "ok",
-        "cumulative_accuracy": 0.4844,
+        "cumulative_accuracy": 0.4867,
         "by_regime": {
           "RISK-ON": {
             "n": 4766,
@@ -28317,10 +28337,10 @@
             "provisional": false
           },
           "RISK-OFF": {
-            "n": 269,
-            "n_folds": 3,
-            "accuracy": 0.7881,
-            "alpha_mean_pct": 0.286,
+            "n": 359,
+            "n_folds": 4,
+            "accuracy": 0.7716,
+            "alpha_mean_pct": -0.148,
             "provisional": false
           }
         }
@@ -28334,17 +28354,17 @@
     },
     "bias_monitor": {
       "n_total_predictions": 27740,
-      "n_evaluated": 26196,
+      "n_evaluated": 26376,
       "long_ratio": 0.86,
       "long_bias_warning": true,
       "top_sector": "Technology",
       "top_sector_pct": 42.6,
       "sector_concentration_warning": false,
       "calibration": {
-        "accuracy": 0.4895,
-        "mean_abs_predicted": 3.682,
-        "mean_abs_realized": 0.097,
-        "overconfidence_ratio": 37.833
+        "accuracy": 0.4912,
+        "mean_abs_predicted": 3.689,
+        "mean_abs_realized": 0.121,
+        "overconfidence_ratio": 30.587
       }
     },
     "alerts": [
@@ -28359,5 +28379,5 @@
     },
     "label": "ADVISORY ONLY \u00b7 paper trading \u00b7 unverified \u00b7 single-regime baseline"
   },
-  "updated": "2026-12-24T11:49:52Z"
+  "updated": "2026-12-24T15:00:52Z"
 }
