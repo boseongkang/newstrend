@@ -13639,10 +13639,20 @@
         "after_fdr": 57,
         "after_holdout": 51
       }
+    },
+    {
+      "updated": "2026-12-30T16:03:44Z",
+      "n_experiments": 60,
+      "n_candidates": 39,
+      "funnel": {
+        "raw_significant": 57,
+        "after_fdr": 57,
+        "after_holdout": 39
+      }
     }
   ],
   "latest": {
-    "updated": "2026-12-30T10:27:38Z",
+    "updated": "2026-12-30T16:03:44Z",
     "n_experiments": 60,
     "n_valid": 60,
     "n_errors": 0,
@@ -13794,10 +13804,10 @@
       "2026-11-11",
       "2026-11-12",
       "2026-11-13",
-      "2026-11-14"
+      "2026-11-14",
+      "2026-11-15"
     ],
     "holdout_dates": [
-      "2026-11-15",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -13833,10 +13843,11 @@
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "data_quality": {
-      "n_rows": 16181,
+      "n_rows": 16271,
       "missing_rates": {
         "ta_rsi14": 0.0,
         "ta_hv20": 0.0,
@@ -13849,11 +13860,11 @@
         "quality_score": 0.166,
         "growth_score": 0.166,
         "health_score": 0.166,
-        "insider_score": 0.09
+        "insider_score": 0.089
       },
       "outlier_counts": {
-        "ta_hv20": 66,
-        "sentiment_score": 368,
+        "ta_hv20": 67,
+        "sentiment_score": 370,
         "sentiment_total": 100,
         "insider_score": 153
       },
@@ -13864,7 +13875,7 @@
     "defense_funnel": {
       "raw_significant": 57,
       "after_fdr": 57,
-      "after_holdout": 51
+      "after_holdout": 39
     },
     "candidates": [
       {
@@ -13878,21 +13889,7 @@
         },
         "explore_alpha": 0.5778,
         "explore_p": 0.0008,
-        "holdout_alpha": 0.4227,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Ridge_ta_only_high_vol_5d",
-        "config": {
-          "id": "Ridge_ta_only_high_vol_5d",
-          "model": "Ridge",
-          "features": "ta_only",
-          "universe": "high_vol",
-          "horizon": 5
-        },
-        "explore_alpha": 0.8445,
-        "explore_p": 0.001466,
-        "holdout_alpha": 0.4491,
+        "holdout_alpha": 0.0682,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -13906,21 +13903,7 @@
         },
         "explore_alpha": 0.5458,
         "explore_p": 0.001157,
-        "holdout_alpha": 0.4685,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Lasso_ta_only_all_5d",
-        "config": {
-          "id": "Lasso_ta_only_all_5d",
-          "model": "Lasso",
-          "features": "ta_only",
-          "universe": "all",
-          "horizon": 5
-        },
-        "explore_alpha": 0.4809,
-        "explore_p": 0.003241,
-        "holdout_alpha": 0.1177,
+        "holdout_alpha": 0.2244,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -13934,7 +13917,7 @@
         },
         "explore_alpha": 0.4841,
         "explore_p": 0.00186,
-        "holdout_alpha": 0.5826,
+        "holdout_alpha": 0.3512,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -13948,7 +13931,7 @@
         },
         "explore_alpha": 0.9928,
         "explore_p": 0.0,
-        "holdout_alpha": 0.5709,
+        "holdout_alpha": 0.1642,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -13962,7 +13945,7 @@
         },
         "explore_alpha": 1.2027,
         "explore_p": 8e-06,
-        "holdout_alpha": 0.7444,
+        "holdout_alpha": 0.4986,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -13976,7 +13959,7 @@
         },
         "explore_alpha": 0.7603,
         "explore_p": 3e-06,
-        "holdout_alpha": 0.6479,
+        "holdout_alpha": 0.403,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -13990,7 +13973,7 @@
         },
         "explore_alpha": 0.9426,
         "explore_p": 0.0,
-        "holdout_alpha": 0.6989,
+        "holdout_alpha": 0.4452,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14004,7 +13987,7 @@
         },
         "explore_alpha": 1.2263,
         "explore_p": 6e-06,
-        "holdout_alpha": 0.9419,
+        "holdout_alpha": 0.5027,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14018,35 +14001,7 @@
         },
         "explore_alpha": 0.6126,
         "explore_p": 8.7e-05,
-        "holdout_alpha": 0.7963,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Ridge_ta_news_all_5d",
-        "config": {
-          "id": "Ridge_ta_news_all_5d",
-          "model": "Ridge",
-          "features": "ta_news",
-          "universe": "all",
-          "horizon": 5
-        },
-        "explore_alpha": 0.5809,
-        "explore_p": 0.000786,
-        "holdout_alpha": 0.387,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Ridge_ta_news_high_vol_5d",
-        "config": {
-          "id": "Ridge_ta_news_high_vol_5d",
-          "model": "Ridge",
-          "features": "ta_news",
-          "universe": "high_vol",
-          "horizon": 5
-        },
-        "explore_alpha": 0.74,
-        "explore_p": 0.004021,
-        "holdout_alpha": 0.1246,
+        "holdout_alpha": 0.4099,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14060,7 +14015,7 @@
         },
         "explore_alpha": 0.543,
         "explore_p": 0.001325,
-        "holdout_alpha": 0.671,
+        "holdout_alpha": 0.4294,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14074,7 +14029,7 @@
         },
         "explore_alpha": 0.4582,
         "explore_p": 0.002067,
-        "holdout_alpha": 0.7806,
+        "holdout_alpha": 0.6056,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14088,7 +14043,7 @@
         },
         "explore_alpha": 0.8964,
         "explore_p": 0.0,
-        "holdout_alpha": 0.647,
+        "holdout_alpha": 0.433,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14102,7 +14057,7 @@
         },
         "explore_alpha": 0.6461,
         "explore_p": 7.2e-05,
-        "holdout_alpha": 0.5301,
+        "holdout_alpha": 0.2848,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14116,7 +14071,7 @@
         },
         "explore_alpha": 0.6848,
         "explore_p": 8.3e-05,
-        "holdout_alpha": 0.3727,
+        "holdout_alpha": 0.0947,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14130,7 +14085,7 @@
         },
         "explore_alpha": 0.9823,
         "explore_p": 0.000308,
-        "holdout_alpha": 0.6906,
+        "holdout_alpha": 0.1382,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14144,35 +14099,7 @@
         },
         "explore_alpha": 0.6107,
         "explore_p": 0.000279,
-        "holdout_alpha": 0.6168,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Lasso_ta_fundamental_all_5d",
-        "config": {
-          "id": "Lasso_ta_fundamental_all_5d",
-          "model": "Lasso",
-          "features": "ta_fundamental",
-          "universe": "all",
-          "horizon": 5
-        },
-        "explore_alpha": 0.5331,
-        "explore_p": 0.001082,
-        "holdout_alpha": 0.2811,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Lasso_ta_fundamental_high_vol_5d",
-        "config": {
-          "id": "Lasso_ta_fundamental_high_vol_5d",
-          "model": "Lasso",
-          "features": "ta_fundamental",
-          "universe": "high_vol",
-          "horizon": 5
-        },
-        "explore_alpha": 0.6562,
-        "explore_p": 0.008186,
-        "holdout_alpha": 0.4037,
+        "holdout_alpha": 0.3497,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14186,7 +14113,7 @@
         },
         "explore_alpha": 0.5583,
         "explore_p": 0.000281,
-        "holdout_alpha": 0.6961,
+        "holdout_alpha": 0.2976,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14200,7 +14127,7 @@
         },
         "explore_alpha": 1.3048,
         "explore_p": 0.0,
-        "holdout_alpha": 0.9245,
+        "holdout_alpha": 0.8703,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14214,7 +14141,7 @@
         },
         "explore_alpha": 1.9713,
         "explore_p": 0.0,
-        "holdout_alpha": 1.3139,
+        "holdout_alpha": 1.1474,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14228,7 +14155,7 @@
         },
         "explore_alpha": 1.0209,
         "explore_p": 0.0,
-        "holdout_alpha": 0.912,
+        "holdout_alpha": 0.6217,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14242,7 +14169,7 @@
         },
         "explore_alpha": 1.4234,
         "explore_p": 0.0,
-        "holdout_alpha": 1.5593,
+        "holdout_alpha": 1.098,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14256,7 +14183,7 @@
         },
         "explore_alpha": 2.1403,
         "explore_p": 0.0,
-        "holdout_alpha": 1.9561,
+        "holdout_alpha": 1.4704,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14270,7 +14197,7 @@
         },
         "explore_alpha": 1.0143,
         "explore_p": 0.0,
-        "holdout_alpha": 1.0818,
+        "holdout_alpha": 0.8087,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14284,21 +14211,7 @@
         },
         "explore_alpha": 0.5868,
         "explore_p": 0.000825,
-        "holdout_alpha": 0.3882,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Ridge_ta_sentiment_high_vol_5d",
-        "config": {
-          "id": "Ridge_ta_sentiment_high_vol_5d",
-          "model": "Ridge",
-          "features": "ta_sentiment",
-          "universe": "high_vol",
-          "horizon": 5
-        },
-        "explore_alpha": 0.8575,
-        "explore_p": 0.001238,
-        "holdout_alpha": 0.4361,
+        "holdout_alpha": 0.0896,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14312,21 +14225,7 @@
         },
         "explore_alpha": 0.5464,
         "explore_p": 0.001204,
-        "holdout_alpha": 0.5023,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Lasso_ta_sentiment_all_5d",
-        "config": {
-          "id": "Lasso_ta_sentiment_all_5d",
-          "model": "Lasso",
-          "features": "ta_sentiment",
-          "universe": "all",
-          "horizon": 5
-        },
-        "explore_alpha": 0.4885,
-        "explore_p": 0.002821,
-        "holdout_alpha": 0.1292,
+        "holdout_alpha": 0.2597,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14340,7 +14239,7 @@
         },
         "explore_alpha": 0.4868,
         "explore_p": 0.001661,
-        "holdout_alpha": 0.5786,
+        "holdout_alpha": 0.3404,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14354,7 +14253,7 @@
         },
         "explore_alpha": 0.9969,
         "explore_p": 0.0,
-        "holdout_alpha": 0.5865,
+        "holdout_alpha": 0.1703,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14368,7 +14267,7 @@
         },
         "explore_alpha": 1.2083,
         "explore_p": 8e-06,
-        "holdout_alpha": 0.8167,
+        "holdout_alpha": 0.4345,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14382,7 +14281,7 @@
         },
         "explore_alpha": 0.7942,
         "explore_p": 1e-06,
-        "holdout_alpha": 0.5901,
+        "holdout_alpha": 0.4204,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14396,7 +14295,7 @@
         },
         "explore_alpha": 0.9497,
         "explore_p": 0.0,
-        "holdout_alpha": 0.7481,
+        "holdout_alpha": 0.7222,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14410,7 +14309,7 @@
         },
         "explore_alpha": 1.1847,
         "explore_p": 9e-06,
-        "holdout_alpha": 1.1109,
+        "holdout_alpha": 0.7621,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14424,7 +14323,7 @@
         },
         "explore_alpha": 0.6992,
         "explore_p": 2.2e-05,
-        "holdout_alpha": 0.7607,
+        "holdout_alpha": 0.4139,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14438,21 +14337,7 @@
         },
         "explore_alpha": 0.6764,
         "explore_p": 0.00014,
-        "holdout_alpha": 0.4236,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Ridge_all_features_high_vol_5d",
-        "config": {
-          "id": "Ridge_all_features_high_vol_5d",
-          "model": "Ridge",
-          "features": "all_features",
-          "universe": "high_vol",
-          "horizon": 5
-        },
-        "explore_alpha": 0.8164,
-        "explore_p": 0.002255,
-        "holdout_alpha": 0.1441,
+        "holdout_alpha": 0.0035,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14466,21 +14351,7 @@
         },
         "explore_alpha": 0.6692,
         "explore_p": 7.4e-05,
-        "holdout_alpha": 0.7213,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "Lasso_all_features_all_5d",
-        "config": {
-          "id": "Lasso_all_features_all_5d",
-          "model": "Lasso",
-          "features": "all_features",
-          "universe": "all",
-          "horizon": 5
-        },
-        "explore_alpha": 0.5247,
-        "explore_p": 0.000924,
-        "holdout_alpha": 0.0617,
+        "holdout_alpha": 0.4133,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14494,35 +14365,7 @@
         },
         "explore_alpha": 0.5688,
         "explore_p": 0.000204,
-        "holdout_alpha": 0.8141,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "RandomForest_all_features_all_5d",
-        "config": {
-          "id": "RandomForest_all_features_all_5d",
-          "model": "RandomForest",
-          "features": "all_features",
-          "universe": "all",
-          "horizon": 5
-        },
-        "explore_alpha": 1.2568,
-        "explore_p": 0.0,
-        "holdout_alpha": 0.0065,
-        "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
-      },
-      {
-        "id": "RandomForest_all_features_high_vol_5d",
-        "config": {
-          "id": "RandomForest_all_features_high_vol_5d",
-          "model": "RandomForest",
-          "features": "all_features",
-          "universe": "high_vol",
-          "horizon": 5
-        },
-        "explore_alpha": 1.7566,
-        "explore_p": 0.0,
-        "holdout_alpha": 0.07,
+        "holdout_alpha": 0.5947,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14536,7 +14379,7 @@
         },
         "explore_alpha": 1.0571,
         "explore_p": 0.0,
-        "holdout_alpha": 0.7247,
+        "holdout_alpha": 0.5015,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14550,7 +14393,7 @@
         },
         "explore_alpha": 1.291,
         "explore_p": 0.0,
-        "holdout_alpha": 1.0024,
+        "holdout_alpha": 0.5201,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14564,7 +14407,7 @@
         },
         "explore_alpha": 1.9534,
         "explore_p": 0.0,
-        "holdout_alpha": 0.7344,
+        "holdout_alpha": 0.35,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       },
       {
@@ -14578,7 +14421,7 @@
         },
         "explore_alpha": 1.0731,
         "explore_p": 0.0,
-        "holdout_alpha": 0.8501,
+        "holdout_alpha": 0.4213,
         "status": "CANDIDATE \u2014 awaiting out-of-time confirmation"
       }
     ],
@@ -14593,7 +14436,7 @@
       },
       {
         "id": "Ridge_ta_only_high_vol_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.8445,
         "p": 0.001466,
         "acc": 0.5217,
@@ -14609,7 +14452,7 @@
       },
       {
         "id": "Lasso_ta_only_all_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.4809,
         "p": 0.003241,
         "acc": 0.5137,
@@ -14681,7 +14524,7 @@
       },
       {
         "id": "Ridge_ta_news_all_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.5809,
         "p": 0.000786,
         "acc": 0.5231,
@@ -14689,7 +14532,7 @@
       },
       {
         "id": "Ridge_ta_news_high_vol_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.74,
         "p": 0.004021,
         "acc": 0.5169,
@@ -14801,7 +14644,7 @@
       },
       {
         "id": "Lasso_ta_fundamental_all_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.5331,
         "p": 0.001082,
         "acc": 0.518,
@@ -14809,7 +14652,7 @@
       },
       {
         "id": "Lasso_ta_fundamental_high_vol_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.6562,
         "p": 0.008186,
         "acc": 0.5155,
@@ -14881,7 +14724,7 @@
       },
       {
         "id": "Ridge_ta_sentiment_high_vol_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.8575,
         "p": 0.001238,
         "acc": 0.5227,
@@ -14897,7 +14740,7 @@
       },
       {
         "id": "Lasso_ta_sentiment_all_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.4885,
         "p": 0.002821,
         "acc": 0.5142,
@@ -14977,7 +14820,7 @@
       },
       {
         "id": "Ridge_all_features_high_vol_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.8164,
         "p": 0.002255,
         "acc": 0.5216,
@@ -14993,7 +14836,7 @@
       },
       {
         "id": "Lasso_all_features_all_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 0.5247,
         "p": 0.000924,
         "acc": 0.5152,
@@ -15017,7 +14860,7 @@
       },
       {
         "id": "RandomForest_all_features_all_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 1.2568,
         "p": 0.0,
         "acc": 0.5537,
@@ -15025,7 +14868,7 @@
       },
       {
         "id": "RandomForest_all_features_high_vol_5d",
-        "status": "CANDIDATE",
+        "status": "fdr_pass_holdout_fail",
         "alpha": 1.7566,
         "p": 0.0,
         "acc": 0.5491,
@@ -15065,5 +14908,5 @@
       }
     ]
   },
-  "updated": "2026-12-30T10:27:38Z"
+  "updated": "2026-12-30T16:03:44Z"
 }
